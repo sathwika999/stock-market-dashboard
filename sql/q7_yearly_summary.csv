@@ -1,0 +1,16 @@
+Company,Year,Avg_Close,Avg_Daily_Return,Avg_Volatility,Avg_RSI
+Alphabet (Google),2022,113.7,-0.169,2.48,45.18
+Alphabet (Google),2023,117.82,0.202,1.91,56.17
+Alphabet (Google),2024,162.56,0.142,1.68,56.23
+Apple Inc.,2022,151.84,-0.107,2.25,47.67
+Apple Inc.,2023,170.35,0.168,1.32,58.25
+Apple Inc.,2024,205.47,0.12,1.39,54.47
+Infosys,2022,1440.08,-0.069,1.76,48.3
+Infosys,2023,1312.58,0.031,1.37,52.34
+Infosys,2024,1628.95,0.109,1.43,54.84
+Reliance Industries,2022,1152.28,0.039,1.68,50.97
+Reliance Industries,2023,1153.91,0.046,1.08,52.21
+Reliance Industries,2024,1415.25,-0.015,1.39,49.47
+Tata Consultancy Services,2022,3034.02,-0.048,1.48,48.36
+Tata Consultancy Services,2023,3133.82,0.083,1.1,54.25
+Tata Consultancy Services,2024,3860.32,0.054,1.33,51.53

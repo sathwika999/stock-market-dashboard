@@ -1,0 +1,61 @@
+Company,Year,Quarter,Avg_Daily_Return,Trading_Days
+Alphabet (Google),2022,1,-0.044,61
+Alphabet (Google),2022,2,-0.36,62
+Alphabet (Google),2022,3,-0.177,64
+Alphabet (Google),2022,4,-0.093,63
+Alphabet (Google),2023,1,0.291,62
+Alphabet (Google),2023,2,0.245,62
+Alphabet (Google),2023,3,0.154,63
+Alphabet (Google),2023,4,0.121,63
+Alphabet (Google),2024,1,0.143,61
+Alphabet (Google),2024,2,0.316,63
+Alphabet (Google),2024,3,-0.131,64
+Alphabet (Google),2024,4,0.245,63
+Apple Inc.,2022,1,-0.048,61
+Apple Inc.,2022,2,-0.359,62
+Apple Inc.,2022,3,0.037,64
+Apple Inc.,2022,4,-0.064,63
+Apple Inc.,2023,1,0.399,62
+Apple Inc.,2023,2,0.271,62
+Apple Inc.,2023,3,-0.187,63
+Apple Inc.,2023,4,0.193,63
+Apple Inc.,2024,1,-0.179,61
+Apple Inc.,2024,2,0.343,63
+Apple Inc.,2024,3,0.17,64
+Apple Inc.,2024,4,0.134,63
+Infosys,2022,1,0.022,60
+Infosys,2022,2,-0.39,62
+Infosys,2022,3,-0.039,63
+Infosys,2022,4,0.132,62
+Infosys,2023,1,-0.08,62
+Infosys,2023,2,-0.075,60
+Infosys,2023,3,0.127,63
+Infosys,2023,4,0.151,60
+Infosys,2024,1,-0.036,60
+Infosys,2024,2,0.115,60
+Infosys,2024,3,0.29,64
+Infosys,2024,4,0.056,61
+Reliance Industries,2022,1,0.169,60
+Reliance Industries,2022,2,-0.005,62
+Reliance Industries,2022,3,-0.121,63
+Reliance Industries,2022,4,0.118,62
+Reliance Industries,2023,1,-0.133,62
+Reliance Industries,2023,2,0.153,60
+Reliance Industries,2023,3,0.006,63
+Reliance Industries,2023,4,0.166,60
+Reliance Industries,2024,1,0.245,60
+Reliance Industries,2024,2,0.101,60
+Reliance Industries,2024,3,-0.079,64
+Reliance Industries,2024,4,-0.317,61
+Tata Consultancy Services,2022,1,-0.02,60
+Tata Consultancy Services,2022,2,-0.193,62
+Tata Consultancy Services,2022,3,-0.118,63
+Tata Consultancy Services,2022,4,0.141,62
+Tata Consultancy Services,2023,1,0.018,62
+Tata Consultancy Services,2023,2,0.066,60
+Tata Consultancy Services,2023,3,0.116,63
+Tata Consultancy Services,2023,4,0.132,60
+Tata Consultancy Services,2024,1,0.058,60
+Tata Consultancy Services,2024,2,0.03,60
+Tata Consultancy Services,2024,3,0.153,64
+Tata Consultancy Services,2024,4,-0.03,61
